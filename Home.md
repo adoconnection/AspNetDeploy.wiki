@@ -1,1 +1,1 @@
-Welcome to the AspNetDeploy wiki!
+* [Setup](https://github.com/adoconnection/AspNetDeploy/wiki/Setup)
